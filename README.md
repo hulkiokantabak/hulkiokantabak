@@ -6,6 +6,8 @@ I work across fiction, poetry, essays, photography, digital art and interactive 
 
 **[Start at hulkiokantabak.ai →](https://hulkiokantabak.ai/)** — the main home for my books, artworks, music and web projects. This GitHub profile is a shorter route into the reading sites, experiments and tools.
 
+[Browse the web projects by subject](https://hulkiokantabak.github.io/) · [Books and essays](https://hulkiokantabak.github.io/#read) · [Art and experiments](https://hulkiokantabak.github.io/#explore) · [Games](https://hulkiokantabak.github.io/#play) · [Research and tools](https://hulkiokantabak.github.io/#study)
+
 ### Books · Kitaplar
 
 The books have companion websites for reading in the browser. Several are available in both English and Turkish; published editions and the wider catalogue are linked from the main site.
@@ -17,6 +19,10 @@ The books have companion websites for reading in the browser. Several are availa
 - **[Utopia Without Us](https://hulkiokantabak.github.io/utopia-without-us/)** — a novella; humanity translates itself out of the body, and the Earth heals, unwitnessed.
 - **[Vera / Віра](https://hulkiokantabak.github.io/vera/)** — a literary novel.
 - **[Visiting Hours / Ziyaret Saatleri](https://hulkiokantabak.github.io/visiting-hours/)** — sixty linked stories in one unnamed city, with a City Guide of a hundred and eighty diagrams (English & Turkish).
+- **[December, This Year](https://hulkiokantabak.github.io/december-this-year/)** — twenty stories told in one night in Beyoğlu.
+- **[Twenty Past One](https://hulkiokantabak.github.io/twenty-past-one/)** — a love story in sixty-nine hours, told by both people in it.
+- **[The Beauty Was in the Asking](https://hulkiokantabak.github.io/the-beauty-was-in-the-asking/)** — conversations between a writer and two AIs.
+- **[Three Essays on Intimacy](https://hulkiokantabak.github.io/three-essays/)** — *We Choose*, *The Unbonded Age* and *The Narcissistic Flame*. Read, listen or download the English and Turkish editions.
 
 ### Art & photography · Sanat ve fotoğraf
 
